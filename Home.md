@@ -1,3 +1,5 @@
+📈🥤 Coca-Cola Stock Analysis – Live & Updated 🤖📊
+
 The project is designed to provide data-driven insights 🔍, trend analysis 📊, and predictive modeling 🔮 using historical and near real-time stock data.
 
 The project begins with data collection 📥, where historical stock prices, trading volumes, and market indicators are gathered from reliable financial sources 🌐📂. This is followed by data cleaning and preprocessing 🧹, handling missing values, outliers, and inconsistencies to ensure high-quality input for analysis ⚙️✅.
